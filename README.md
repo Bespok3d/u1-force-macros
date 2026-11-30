@@ -5,6 +5,8 @@
 ![printer](https://img.shields.io/badge/printer-Snapmaker%20U1-informational)
 ![stock firmware](https://img.shields.io/badge/stock%20firmware-no%20flashing-brightgreen)
 
+[Website](https://bespok3d.app/) · [Docs](https://bespok3d.app/docs/) · [Release announcements](https://bespok3d.app/docs/releases/)
+
 A co-repo of Bespok3d plugins for the Snapmaker U1 that publishes its own sub-list.
 
 Plugins:
