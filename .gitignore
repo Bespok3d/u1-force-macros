@@ -4,3 +4,4 @@ dist/
 __pycache__/
 # A test's own dependency, installed by the gate. Declared in tests/requirements.txt, never committed.
 */tests/.deps/
+node_modules/
